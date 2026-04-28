@@ -1,0 +1,78 @@
+{
+    "admin": {
+        "questions_asked": 10,
+        "reset_time": "2026-04-28T00:01:39.436208",
+        "chat_history": [
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **hello**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **hello**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "hwllo"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **hwllo**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "d"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **d**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "d"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **d**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "d"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **d**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            },
+            {
+                "role": "user",
+                "content": "d"
+            },
+            {
+                "role": "assistant",
+                "content": "Analysis for **d**: Current indicators show a positive trend in this region for the upcoming quarter. Yields remain stable compared to the state average."
+            }
+        ]
+    },
+    "abc": {
+        "questions_asked": 1,
+        "reset_time": "2026-04-28T00:23:19.038414",
+        "chat_history": [
+            {
+                "role": "user",
+                "content": "hello"
+            },
+            {
+                "role": "assistant",
+                "content": "Based on current growth indicators for your query, this suburb shows a trend of increasing yield. (User: abc)"
+            }
+        ]
+    }
+}
